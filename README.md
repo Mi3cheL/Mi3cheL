@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hi 👋 I'm Michał
+I'm a Cybersecurity student with a strong interest in information security and infrastructure.
+I actively expand my knowledge by working on my HomeLab environment, where I experiment with virtualization, Windows/Linux systems, and technical configurations to build practical skills.
 
-<!--
-**Mi3cheL/Mi3cheL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+_____________________________________
 
-Here are some ideas to get you started:
+**Currently Working On**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• Developing a tool for automated content display on monitors (kiosk / digital signage style project) <br>
+• Simulating real-world attack and defense scenarios in my HomeLab environment <br>
+• Working with servers and learning system configuration and security hardening
+
+_____________________________________
+
+**Contact**
+
+Email: wierzbicki.michal03@gmail.com <br>
+LinkedIn: https://www.linkedin.com/in/michał-wierzbicki-493a03307/
+
+
